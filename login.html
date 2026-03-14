@@ -1,0 +1,168 @@
+<html>
+<head>
+    <title>Job Search Portal - Login</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link rel="icon" type="text/css" href="https://t4.ftcdn.net/jpg/05/05/61/73/360_F_505617309_NN1CW7diNmGXJfMicpY9eXHKV4sqzO5H.jpg">
+</head>
+<style type="text/css">
+/* General styling */
+.login-container {
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    height: 100vh;
+}
+
+.card {
+    border-radius: 15px;
+    background-color: rgba(255, 255, 255, 0.9);
+    z-index: 2;
+    position: relative;
+}
+
+.welcome-image {
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.card h2 {
+    font-family: 'Arial', sans-serif;
+    font-weight: 600;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    background-color: #f4f4f4;
+}
+
+/* Background image slideshow */
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    z-index: -1;
+    animation: slide 15s infinite;
+}
+
+@keyframes slide {
+    0% { background-image: url('Picture/1.jpg') }
+    22% { background-image: url('Picture/2.avif'); }
+    55% { background-image: url('Picture/3.avif'); }
+    100% { background-image: url('Picture/4.jpg'); }
+}
+
+/* Button styles */
+.d-grid a {
+    text-decoration: none;
+    color: white;
+    background-color: blue;
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.d-grid a:hover {
+    background-color: white;
+    color: black;
+}
+
+/* Company logo styling */
+.logo-container {
+    text-align: center;
+}
+
+.logo-container img {
+    width: 250px;
+    height: auto;
+    border-radius: 20%;
+    border: 10px solid black;
+    transition: 0.8s;
+    padding: 10px;
+
+}
+.logo-container img:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+    border: none;
+
+}
+
+@media (max-width: 768px) {
+    .logo-container {
+        display: none;
+    }
+}
+</style>
+<body>
+    <div class="login-container d-flex align-items-center justify-content-center">
+        <div class="row w-100">
+            <!-- Logo Column (Now on the Left) -->
+            <div class="col-lg-6 d-flex align-items-center justify-content-center">
+                <div class="logo-container">
+                    <a href="about.html"><img src="Picture/logo.gif" alt="Company Logo"></a>
+                </div>
+            </div>
+            <!-- Login Form Column (Now on the Right) -->
+            <div class="col-lg-6 d-flex align-items-center justify-content-center">
+                <div class="card shadow-lg p-4">
+                    <div class="text-center">
+                        <h2 class="mb-4">Welcome To <a href="about.html">DreamDrive</a></h2>
+                    </div>
+                    <form action="login_handler.php" method="POST">
+                        <div class="mb-3">
+                            <label for="email" class="form-label">
+                                <i class="fas fa-envelope"></i> Email address
+                            </label>
+                            <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                        </div>
+                        <div class="mb-3">
+                            <label for="password" class="form-label">
+                                <i class="fas fa-lock"></i> Password
+                            </label>
+                            <input type="password" class="form-control" id="password" placeholder="Enter your password">
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary">Login</button>
+
+                        </div>
+                        <div class="text-center mt-3">
+                            <a href="apply.html" target="blank">Forgot Password?</a>
+                        </div>
+                        <div class="text-center mt-2">
+                            <a href="apply.html" target="blank">Don't have an account? Register here</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>   

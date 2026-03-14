@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" type="image/png" href="img/favicon.ico">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="https://t4.ftcdn.net/jpg/05/05/61/73/360_F_505617309_NN1CW7diNmGXJfMicpY9eXHKV4sqzO5H.jpg">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-image: url('https://www.link-to-your-background-image.com/background.jpg');
+            background-size: cover;
+            background-position: center;
+            color: #333;
+            line-height: 1.6;
+            background-attachment: fixed;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        header {
+            background-color: rgba(44, 62, 80, 0.9); /* Transparent background */
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        header .logo img {
+            width: 190px;
+            height: auto;
+            border-radius: 30%;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            font-weight: bold;
+            letter-spacing: 1.2px;
+            color: white;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li {
+            display: inline-block;
+            position: relative;
+        }
+
+        nav ul li a {
+            font-weight: bold;
+            color: white;
+            padding: 10px 15px;
+            transition: background-color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 5px;
+        }
+
+        .contact-container {
+            display: flex; /* Use flexbox for layout */
+            margin: 50px;
+            gap: 20px; /* Space between the form and address */
+        }
+
+        .contact-form {
+            flex: 1; /* Allow form to take full available width */
+            padding: 20px;
+            background-color: #34495e;
+            border-radius: 10px;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: calc(100% - 20px);
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid orange;
+            font-size: 16px;
+        }
+
+        .contact-form button {
+            padding: 10px 20px;
+            background-color: orange;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .contact-form button:hover {
+            background-color: darkorange;
+            transition: 0.3s;
+        }
+
+        .address-container {
+            flex: 1; /* Allow address container to take full available width */
+            display: flex;
+            flex-direction: column; /* Stack elements vertically */
+            align-items: center; /* Center align items */
+            justify-content: center; /* Center vertically */
+            background-color: #2c3e50;
+            color: white;
+            border-radius: 10px;
+            padding: 20px;
+            animation: fadeIn 0.5s ease;
+        }
+
+       .address-container img {
+            width: 100px; /* Adjust image size */
+            height: auto;
+            border-radius: 50%; /* Optional: Make the image round */
+            margin-bottom: 20px;
+        }*
+
+        .map-container {
+            grid-column: span 4; /* Full width for map */
+            height: 300px; /* Set a height for the map */
+            margin: 20px 0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .content {
+            margin: 30px;
+            padding: 20px;
+        }
+
+        .content p {
+            line-height: 25px;
+            font-size: 22px;
+            text-align: justify;
+            margin-bottom: 30px;
+        }
+
+        .content a {
+            text-decoration: none;
+            color: white;
+            padding: 5px;
+        }
+
+        .content a:hover {
+            color: white;
+            background-color: darkorange;
+        }
+
+        .last {
+            font-size: 20px;
+        }
+
+        .finish {
+            text-align: center;
+            font-size: 22px;
+            margin-left: 20%;
+            padding: 20px;
+            color: white;
+        }
+
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 40px;
+    background-color: #34495e; /* Dark background for the contact section */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.content {
+    flex: 1 1 45%;
+    color: white; /* White text for contrast */
+    margin-right: 20px;
+}
+.content img{
+    width: 100px;
+    height: auto;
+    border-radius: 20px;
+}
+
+.content h1 {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+
+.content p {
+    line-height: 1.6;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.content h2 a {
+    color: orange; /* Highlight email link */
+    font-weight: bold;
+}
+
+.nav, .services, .contactus {
+    flex: 1 1 20%; /* Responsive flex basis */
+    margin: 10px;
+    background-color: #2c3e50; /* Slightly lighter background */
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    transition: background-color 0.3s;
+}
+
+.nav h1, .services h1, .contactus h1 {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+.nav a, .services a {
+    display: block; /* Makes links stack vertically */
+    color: white; /* Default link color */
+    text-decoration: none;
+    margin: 10px 0;
+    padding: 5px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav a:hover, .services a:hover {
+    background-color: darkorange; /* Highlight on hover */
+    color: white; /* Keep text white on hover */
+    letter-spacing: 9px;
+    transition: 1.4s;
+}
+
+.contactus a {
+    color: white; /* Icon link color */
+    font-size: 1.5em; /* Increase icon size */
+    margin-right: 15px; /* Spacing between icons */
+}
+
+.contactus a:hover {
+    color: orange; /* Highlight on hover */
+}
+.last {
+    margin-top: 20px; /* Space above last links */
+}
+
+.last a {
+    display: flex;
+    align-items: center; /* Align icons with text */
+    color: white; /* Link color */
+    text-decoration: none;
+}
+
+.last a:hover {
+    color: orange; /* Highlight on hover */
+}
+
+.last i {
+    margin-right: 5px; /* Space between icon and text */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .contact {
+        flex-direction: column; /* Stack items vertically on smaller screens */
+    }
+
+    .content, .nav, .services, .contactus {
+        flex: 1 1 100%; /* Full width on small screens */
+        margin: 0 0 20px 0; /* Bottom margin */
+    }
+}
+
+</style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="about.html"><img src="Picture/logo.gif" alt="Job Search Portal Logo" /></a>
+        </div>
+        <h1><a href="about.html" target="blank">DreamDrive</a></h1>
+    </header>
+
+    <nav>
+        <ul>
+            <center>
+                <li><a href="index.html" target="blank"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html" target="blank"><i class="fas fa-info-circle"></i> About Us</a></li>
+                <li><a href="job.html" target="blank"><i class="fas fa-briefcase"></i> Job Listings</a></li>
+                <li><a href="apply.html" target="blank"><i class="fas fa-paper-plane"></i> Apply Now</a></li>
+                <li><a href="contact.html" target="blank"><i class="fas fa-phone"></i> Contact Us</a></li>
+            </center>
+        </ul>
+    </nav>
+
+    <section class="contact-container">
+        <div class="contact-form">
+            <h2>Contact Us</h2>
+            <form action="mailto:jobsearch001@gmail.com" method="post" enctype="text/plain">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+
+        <div class="address-container">
+            <a href="https://www.google.com/maps" target="blank"><img src="Picture/address.webp" alt="Office Address"></a>
+            <h2>Our Address</h2>
+            <p>12<sup>th</sup> Street T-Nagar,<br>Chennai, India.</p>
+            <h3><a href="mailto:Dreamdrive001@gmail.com">Dreamdrive001@gmail.com</a></h3>
+            <h3><i class="fa-solid fa-phone-volume"></i> +91 9943568956</h3>
+        </div>
+    </section>
+
+    <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.8354345091914!2d144.95373631567877!3d-37.81627997975115!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642af0bcb15bb%3A0x2c75060d6e1e0a7c!2s12th%20Street%20T-Nagar%2C%20Chennai%2C%20India!5e0!3m2!1sen!2sus!4v1632354134985!5m2!1sen!2sus" allowfullscreen></iframe>
+    </div>
+
+ <section class="contact">
+    <div class="content">
+        <h1><img src="Picture/logo.gif"></h1>
+        <p>If you have any inquiries or need support, feel free to reach out to us. We are here to help you with your job search journey.</p>
+        <h2><a href="mailto:Dreamdrive001@gmail.com">Dreamdrive001@gmail.com</a></h2>
+    </div>
+    <div class="nav">
+        <h1>Quick Links</h1>
+        <a href="index.html" target="blank">Home</a>
+        <a href="job.html" target="blank">Job Listings</a>
+        <a href="about.html" target="blank">About Us</a>
+        <a href="contact.html" target="blank">Contact Us</a>
+    </div>
+    <div class="services">
+        <h1>Our Services</h1>
+        <a href="resume.html" target="blank">Resume Building</a>
+        <a href="Interview.html" target="blank">Interview Preparation</a>
+        <a href="job.html" target="blank">Job Alerts</a>
+        <a href="Privacy.html" target="blank">Privacy Policy</a>
+    </div>
+    <div class="contactus">
+        <h1>Connect with Us</h1>
+        <a href="https://x.com/?lang=en" target="blank"><i class="fa-brands fa-square-twitter"></i></a>
+        <a href="index.html" target="blank"><i class="fa-solid fa-globe"></i></a>
+        <a href="https://www.facebook.com/" target="blank"><i class="fa-brands fa-square-facebook"></i></a>
+        <a href="https://in.linkedin.com/" target="blank"><i class="fa-brands fa-linkedin"></i></a>
+        <div class="last">
+            <a href="https://www.google.com/maps/@13.041664,80.1447495,14z?entry=ttu&g_ep=EgoyMDI0MTAyMy4wIKXMDSoASAFQAw%3D%3D" target="blank"><i class="fa-solid fa-location-dot"></i><span>12<sup>th</sup> Street T-Nagar, Chennai, India.</span></a><br>
+            <a href="tellto:993568956" target="blank"><i class="fa-solid fa-phone-volume"></i><span>+91 9943568956</span></a>
+        </div>
+    </div>
+    <div class="finish">
+        <p>© 2024 DreamDrive. All rights reserved.</p>
+    </div>
+</section>
+</body>
+</html>

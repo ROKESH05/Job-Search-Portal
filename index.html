@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Job Search Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" type="text/css" href="https://t4.ftcdn.net/jpg/05/05/61/73/360_F_505617309_NN1CW7diNmGXJfMicpY9eXHKV4sqzO5H.jpg">
+</head>
+<style type="text/css">
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header .logo img {
+    width: 200px;
+    height: auto;
+    border: 10px solid; white;
+    border-radius: 20%;
+}
+
+header h1 {
+    font-size: 2.5em;
+    font-weight: bold;
+    letter-spacing: 1.2px;
+    animation: slideIn 1s ease-in-out;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li {
+    display: inline-block;
+    position: relative;
+}
+
+nav ul li a {
+    font-weight: bold;
+    color: white;
+    padding: 10px 15px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+
+.hero {
+    position: relative;
+    height: 100vh; 
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+    transition: 13s ease;
+}
+
+.hero-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Dark transparent overlay */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay h1 {
+    font-size: 3em;
+    color: white;
+    text-align: center;
+    animation: fadeIn 2s ease-in-out;
+}
+.hero{
+    background-image: url('https://bluewaverp.com/wp-content/uploads/2023/06/1-1024x607.png'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; 
+    background-repeat: no-repeat;
+    color: black; 
+    text-align: center;
+    padding: 100px 0;
+    animation: fadeIn 1.5s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-top: 50px;
+    transition: 2s ease;
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+#about {
+    padding: 60px 20px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+#about h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.about-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px; 
+    animation: slideInUp 1s ease-in-out;
+}
+
+.about-image {
+    width: 450px; 
+    height: auto; 
+    padding: 20px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+    margin-right: 80px;
+    border: 20px solid;
+    transition: 1.7s ease;
+
+}
+
+.about-image:hover {
+    transform: scale(1.05);
+    border: none;
+    transition: 2s ease;
+}
+
+.about-text {
+    max-width: 600px;
+    text-align: left; 
+    line-height: 30px;
+    font-size: 22px;
+    text-align: justify;
+}
+
+/* Job Listings Section */
+#jobs {
+    padding: 60px 0;
+    background-color: #ecf0f1;
+    text-align: center;
+}
+
+#jobs h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    animation: slideInLeft 1s ease-in-out;
+}
+
+.job-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.job-listing {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: fadeInUp 0.8s ease;
+    transition: 0.1s ease;
+}
+
+.job-listing:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    transition: 1s ease;
+    background-color: lightgoldenrodyellow;
+    color: black;
+}
+
+.job-listing h3 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    color: #2980b9;
+}
+
+.job-listing p {
+    margin-bottom: 10px;
+    font-size: 1em;
+    color: #7f8c8d;
+}
+
+.job-listing .job-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+.job-listing:hover .job-image {
+    transform: scale(1.05);
+}
+
+/* Application Form */
+#apply {
+    padding: 60px 0;
+    background-color: #fff;
+    text-align: center;
+}
+
+#apply h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    animation: fadeInDown 1s ease-in-out;
+}
+
+.application-form {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #ecf0f1;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    animation: fadeInUp 1s ease-in-out;
+}
+
+.application-form label {
+    display: block;
+    font-size: 1.1em;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.application-form input,
+.application-form select {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    margin-bottom: 20px;
+    border: 2px solid #bdc3c7;
+    border-radius: 5px;
+    transition: border-color 0.3s ease;
+}
+
+.application-form input:focus,
+.application-form select:focus {
+    border-color: #2980b9;
+    outline: none;
+}
+
+.application-form button {
+    padding: 15px 30px;
+    font-size: 1.2em;
+    color: white;
+    background-color: #27ae60;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.application-form button:hover {
+    background-color: #2ecc71;
+}
+
+/* Footer */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+footer .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+footer .social-icons a {
+    color: white;
+    font-size: 1.5em;
+    transition: color 0.3s ease;
+}
+
+footer .social-icons a:hover {
+    color: #e74c3c;
+}
+
+/* Animations */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes bounceIn {
+    from {
+        transform: scale(0.8);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero h2 {
+        font-size: 2em;
+    }
+
+    .cta-button {
+        font-size: 1em;
+    }
+
+    header h1 {
+        font-size: 2em;
+    }
+}
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+
+
+.fade-in {
+    opacity: 0; /* Start with video invisible */
+    animation: fadeIn 1s forwards; /* Apply fadeIn animation */
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0; /* Start fully transparent */
+    }
+    to {
+        opacity: 1; /* End fully opaque */
+    }
+}
+.hero {
+    position: relative;
+    height: 60vh; /* Set height for the hero section */
+    overflow: hidden; /* Hide overflow */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.about-content button {
+    padding: 10px 20px;
+    font-size: 23px;
+    margin-top: 40px;
+    margin-left: 20%;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.about-content button:hover {
+    background-color: darkorange;
+    transition: 0.3s;
+}
+</style>
+<body>
+<header>
+        <div class="logo">
+        <a href="about.html"><img src="Picture/logo.gif" alt="Job Search Portal Logo" /></a>
+        </div>
+        <h1><a href="about.html">DreamDrive</a></h1>
+    </header>
+    <header>
+    <nav>
+    <ul>
+        <center>
+        <li><a href="index.html" target="blank"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="about.html" target="blank"><i class="fas fa-info-circle"></i> About Us</a></li>
+        <li><a href="job.html" target="blank"><i class="fas fa-briefcase"></i> Job Listings</a></li>
+        <li><a href="apply.html" target="blank"><i class="fas fa-paper-plane"></i> Apply Now</a></li>
+        <li><a href="contact.html" target="blank"><i class="fas fa-phone"></i> Contact Us</a></li>
+        </center>
+    </ul>
+    </nav>
+</header>
+
+
+    <main>
+<section class="hero">
+    <div class="overlay">
+        <h1><a href="about.html">Welcome to DreamDrive</a></h1>
+    </div>
+</section>
+
+
+
+<!-- About Us Section -->
+<section id="about">
+    <h2>About Us</h2>
+    <div class="about-content">
+        <img src="Picture/about.jpg" alt="About Us" class="about-image"> <!-- Replace with your image URL -->
+        <div class="about-text">
+            <p>Welcome to our Job Search Portal! We are dedicated to connecting job seekers with top employers. Our platform provides a seamless experience for both job hunters and companies looking to find the right talent.</p><br><br>
+            <p>Our mission is to empower individuals to find their dream jobs and help businesses build effective teams. Join us in your journey towards career success!</p>
+            <button><a href="about.html" target="blank">View More</a></button>
+        </div>
+    </div>
+</section>
+
+</section>
+
+        <!-- Job Listings Section -->
+        <section id="jobs">
+            <h2>Available Job Listings</h2>
+            <div class="job-grid">
+                <!-- Job 1 -->
+                <div class="job-listing">
+                    <a href="job.html"><img src="Picture/front.jpg" alt="Front-End Developer" class="job-image"></a>
+                    <h3>Front-End Developer</h3>
+                    <p>Company: Tech Solutions</p>
+                    <p>Location: Remote</p>
+                    <p>Description: Looking for an experienced front-end developer to work on web applications using React.js...</p>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="job-listing">
+                    <a href="job.html"><img src="Picture/Backend Developer.jpg" alt="Backend Developer" class="job-image"></a>
+                    <h3>Backend Developer</h3>
+                    <p>Company: Innovate Labs</p>
+                    <p>Location: San Francisco, CA</p>
+                    <p>Description: Join our backend team to build scalable applications with Node.js and MongoDB...</p>
+                </div>
+
+                <!-- Job 3 -->
+                <div class="job-listing">
+                    <a href="job.html"><img src="Picture/Data Scientist.jpg" alt="Data Scientist" class="job-image"></a>
+                    <h3>Data Scientist</h3>
+                    <p>Company: Analytics Hub</p>
+                    <p>Location: New York, NY</p>
+                    <p>Description: We are looking for a data scientist to analyze large datasets and drive business insights...</p>
+                </div>
+
+                <!-- Job 4 -->
+                <div class="job-listing">
+                    <a href="job.html"><img src="Picture/UIUX Designer.jpg" alt="UI/UX Designer" class="job-image"></a>
+                    <h3>UI/UX Designer</h3>
+                    <p>Company: Creative Agency</p>
+                    <p>Location: Remote</p>
+                    <p>Description: Seeking a talented UI/UX designer to create intuitive and engaging user interfaces...</p>
+                </div>
+
+                <!-- Job 5 -->
+                <div class="job-listing">
+                    <a href="job.html"><img src="Picture/Cloud-Engineer.webp" alt="Cloud Engineer" class="job-image"></a>
+                    <h3>Cloud Engineer</h3>
+                    <p>Company: CloudTech</p>
+                    <p>Location: Austin, TX</p>
+                    <p>Description: Cloud engineer needed to manage cloud infrastructure and support deployments on AWS...</p>
+                </div>
+
+                <!-- Job 6 -->
+                <div class="job-listing">
+                    <a href="job.html"><img src="Picture/mobile.jpg" alt="Mobile Developer" class="job-image"></a>
+                    <h3>Mobile App Developer</h3>
+                    <p>Company: Appify Solutions</p>
+                    <p>Location: Chicago, IL</p>
+                    <p>Description: Develop cutting-edge mobile applications for Android and iOS using Flutter...</p>
+                </div>
+
+                <!-- Job 7 -->
+                <div class="job-listing">
+                    <a href="job.html"><img src="Picture/Full-Stack Developer.jpg" alt="Full-Stack Developer" class="job-image"></a>
+                    <h3>Full-Stack Developer</h3>
+                    <p>Company: DevMaster</p>
+                    <p>Location: Remote</p>
+                    <p>Description: Looking for a full-stack developer proficient in both front-end and back-end technologies...</p>
+                </div>
+
+                <!-- Job 8 -->
+                <div class="job-listing">
+                    <a href="job.html"><img src="Picture/Product Manager.jpg" alt="Product Manager" class="job-image"></a>
+                    <h3>Product Manager</h3>
+                    <p>Company: GlobalTech</p>
+                    <p>Location: London, UK</p>
+                    <p>Description: Drive product vision and strategy, working closely with engineering and marketing teams...</p>
+                </div>
+
+                <!-- Job 9 -->
+                <div class="job-listing">
+                    <a href="job.html"><img src="Picture/QA Engineer.jpeg" alt="QA Engineer" class="job-image"></a>
+                    <h3>QA Engineer</h3>
+                    <p>Company: Testify</p>
+                    <p>Location: Remote</p>
+                    <p>Description: QA engineer responsible for ensuring software quality through automated testing...</p>
+                </div>
+
+                <!-- Job 10 -->
+                <div class="job-listing">
+                    <a href="job.html"><img src="Picture/DevOps Engineer.jpg" alt="DevOps Engineer" class="job-image"></a>
+                    <h3>DevOps Engineer</h3>
+                    <p>Company: BuildOps</p>
+                    <p>Location: Berlin, Germany</p>
+                    <p>Description: Join our DevOps team to streamline software delivery pipelines using CI/CD tools...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Job Application Form -->
+        <section id="apply">
+            <h2>Apply for a Job</h2>
+            <form class="application-form" id="jobForm">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="job">Job Title:</label>
+                <select id="job" name="job">
+                    <option value="frontend">Front-End Developer</option>
+                    <option value="backend">Backend Developer</option>
+                    <option value="data-scientist">Data Scientist</option>
+                    <option value="uiux">UI/UX Designer</option>
+                    <option value="cloud-engineer">Cloud Engineer</option>
+                    <option value="mobile-developer">Mobile App Developer</option>
+                    <option value="fullstack">Full-Stack Developer</option>
+                    <option value="product-manager">Product Manager</option>
+                    <option value="qa-engineer">QA Engineer</option>
+                    <option value="devops-engineer">DevOps Engineer</option>
+                </select>
+
+                <label for="resume">Upload Resume:</label>
+                <input type="file" id="resume" name="resume" required>
+
+                <button><a href="submit.html">Submit Application</a></button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2024 DreamDrive. All rights reserved.</p>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/" target="blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://x.com/?lang=en" target="blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://in.linkedin.com/" target="blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/" target="blank"><i class="fab fa-instagram"></i></a>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

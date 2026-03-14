@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Apply Now</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" type="text/css" href="https://t4.ftcdn.net/jpg/05/05/61/73/360_F_505617309_NN1CW7diNmGXJfMicpY9eXHKV4sqzO5H.jpg">
+</head>
+<style>
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.apply-container{
+    font-family: 'Roboto', sans-serif;
+    background-image: url('Picture/istockphoto-1167863983-612x612.jpg'); /* Replace with your desired image URL */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Ensures background stays fixed when scrolling */
+    color: #333;
+    line-height: 1.6;
+    height: 100vh;
+    margin: 0;
+}
+
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-image: url('Picture/5ac0c689f1a600f313f670ca969b10fc.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    background-color: rgba(44, 62, 80, 0.9); /* Transparent background */
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header .logo img {
+    width: 160px;
+    height: auto;
+    border-radius: 20%;
+}
+
+header h1 {
+    font-size: 2.5em;
+    font-weight: bold;
+    letter-spacing: 1.2px;
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li {
+    display: inline-block;
+    position: relative;
+}
+
+nav ul li a {
+    font-weight: bold;
+    color: white;
+    padding: 10px 15px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+.apply-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    text-align: center;
+    animation: fadeIn 1.5s ease;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 24px;
+}
+
+.apply-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group {
+    text-align: left;
+}
+
+.input-group label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.input-group input, .input-group select, .input-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s, transform 0.3s;
+}
+
+.input-group input:focus, .input-group select:focus, .input-group textarea:focus {
+    border-color: #4CAF50;
+    transform: scale(1.02);
+}
+
+.submit-btn  {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .apply-container {
+        margin: 20px;
+    }
+}
+
+
+/* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        footer .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        footer .social-icons a {
+            color: white;
+            font-size: 1.5em;
+            transition: color 0.3s ease;
+        }
+
+        footer .social-icons a:hover {
+            color: #e74c3c;
+        }
+        .submit{
+            padding: 30px;
+            margin: 40px;
+        }
+
+</style>
+<body>
+
+    <header>
+        <div class="logo">
+        <a href="about.html"><img src="Picture/logo.gif" alt="Job Search Portal Logo" /></a>
+        </div>
+        <h1><a href="index.html">DreamDrive</a></h1>
+    </header>
+    <header>
+    <nav>
+    <ul>
+        <center><li><a href="index.html" target="blank"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="about.html" target="blank"><i class="fas fa-info-circle"></i> About Us</a></li>
+        <li><a href="job.html" target="blank"><i class="fas fa-briefcase"></i> Job Listings</a></li>
+        <li><a href="apply.html" target="blank"><i class="fas fa-paper-plane"></i> Apply Now</a></li>
+        <li><a href="contact.html" target="blank"><i class="fas fa-phone"></i> Contact Us</a></li>
+        </center>
+    </ul>
+</nav>
+</header>
+
+    <div  class="apply-container">
+        <h1>Apply for Your Dream Job</h1>
+        <form action="/submit-application" method="POST" enctype="multipart/form-data" class="apply-form">
+            <div class="input-group">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="input-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="input-group">
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div class="input-group">
+                <label for="position">Position:</label>
+                <select id="position" name="position" required>
+                    <option value="developer">-- Select One --</option>
+                    <option value="developer">Developer</option>
+                    <option value="designer">Designer</option>
+                    <option value="manager">Manager</option>
+                    <option value="frontend">Front-End Developer</option>
+                    <option value="backend">Backend Developer</option>
+                    <option value="data-scientist">Data Scientist</option>
+                    <option value="uiux">UI/UX Designer</option>
+                    <option value="cloud-engineer">Cloud Engineer</option>
+                    <option value="mobile-developer">Mobile App Developer</option>
+                    <option value="fullstack">Full-Stack Developer</option>
+                    <option value="product-manager">Product Manager</option>
+                    <option value="qa-engineer">QA Engineer</option>
+                    <option value="devops-engineer">DevOps Engineer</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label for="cover-letter">Cover Letter:</label>
+                <textarea id="cover-letter" name="cover-letter" rows="5" required></textarea>
+            </div>
+            <div class="input-group">
+                <label for="resume">Upload Resume:</label>
+                <input type="file" id="resume" name="resume" accept=".pdf, .doc, .docx" required>
+            </div>
+        </form>
+    </div>
+
+       <center class="submit"><a href="submit.html" class="submit-btn">Submit Application</a></center>
+
+        <!-- Footer -->
+    <footer>
+        <p>© 2024 Dream Drive <br> All rights reserved.</p>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/" target="blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://x.com/?lang=en" target="blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://in.linkedin.com/" target="blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/" target="blank"><i class="fab fa-instagram"></i></a>
+        </div>
+    </footer>
+
+</body>
+</html>

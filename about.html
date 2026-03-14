@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us - Job Search Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" type="text/css" href="https://t4.ftcdn.net/jpg/05/05/61/73/360_F_505617309_NN1CW7diNmGXJfMicpY9eXHKV4sqzO5H.jpg">
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header .logo img {
+    width: 160px;
+    height: auto;
+    border-radius: 10%;
+}
+
+header h1 {
+    font-size: 2.5em;
+    font-weight: bold;
+    letter-spacing: 1.2px;
+    animation: slideIn 1s ease-in-out;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li {
+    display: inline-block;
+    position: relative;
+}
+
+nav ul li a {
+    font-weight: bold;
+    color: white;
+    padding: 10px 15px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+        .head{
+            font-size: 55px;
+            text-align: center;
+            font-weight: solis;
+        }
+
+        /* About Us Section */
+        .about-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .about-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .about-section .about-text {
+            flex: 1;
+            max-width: 600px;
+        }
+
+        .about-text h2 {
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .about-text p {
+            font-size: 1.2em;
+            color: #7f8c8d;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .about-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .about-image img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.5s;
+        }
+
+        .about-image img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Vision Section */
+        .vision-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .vision-section .vision-text {
+            flex: 1;
+        }
+
+        .vision-section .vision-text h2 {
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        .vision-section .vision-text p {
+            font-size: 1.2em;
+            color: #7f8c8d;
+            line-height: 1.8;
+        }
+
+        .vision-section .vision-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .vision-section .vision-image img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.5s;
+        }
+
+        .vision-section .vision-image img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Running Numbers Section */
+        .stats-section {
+            background-color: #ecf0f1;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .stats-grid {
+            display: flex;
+            justify-content: space-around;
+            max-width: 1200px;
+            margin: 0 auto;
+            gap: 20px;
+        }
+
+        .stat-box {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            flex: 1;
+            margin: 20px;
+            text-align: center;
+            transition: 3s ease;
+        }
+        .stat-box:hover{
+            background-color:#b4b8bf;
+            border: 2px solid black;
+            transition: 1s ease;
+            width: 135px;
+        }
+
+        .stat-box img {
+            width: 130px;
+            height: 130px;
+            margin-bottom: 15px;
+            padding: 1px;
+            border: 5px solid green;
+            border-radius: 50%;
+        }
+
+        .stat-number {
+            font-size: 3em;
+            color: #27ae60;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .stat-label {
+            font-size: 1.5em;
+            color: #2c3e50;
+        }
+
+        /* Team Section */
+        .team-section {
+            text-align: center;
+        }
+
+        .team-section h2 {
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 40px;
+        }
+
+        .team-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: center;
+        }
+
+        .team-member {
+            flex: 1;
+            max-width: 300px;
+            text-align: center;
+            margin: 40px;
+        }
+
+        .team-member img {
+            width: 300px;
+            height: 300px;
+            border-radius: 20%;
+            border: 5px solid #2c3e50;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: 1s ease;
+            padding: 30px;
+        }
+
+        .team-member img:hover {
+            width: 200px;
+            height: 200px;
+            transition: 0.5s ease;
+            transform: scale(1.1);
+        }
+
+        .team-member h3 {
+            margin-top: 15px;
+            font-size: 1.5em;
+            color: #2c3e50;
+        }
+
+        .team-member p {
+            font-size: 1.1em;
+            color: #7f8c8d;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        footer .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        footer .social-icons a {
+            color: white;
+            font-size: 1.5em;
+            transition: color 0.3s ease;
+        }
+
+        footer .social-icons a:hover {
+            color: #e74c3c;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+
+    <header>
+        <div class="logo">
+        <a href="index.html"><img src="Picture/logo.gif" alt="Job Search Portal Logo" /></a>
+        </div>
+        <h1><a href="index.html">Dream Drive</a></h1>
+    </header>
+    <header>
+    <nav>
+    <ul>
+        <center><li><a href="index.html" target="blank"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="about.html" target="blank"><i class="fas fa-info-circle"></i> About Us</a></li>
+        <li><a href="job.html" target="blank"><i class="fas fa-briefcase"></i> Job Listings</a></li>
+        <li><a href="apply.html" target="blank"><i class="fas fa-paper-plane"></i> Apply Now</a></li>
+        <li><a href="contact.html" target="blank"><i class="fas fa-phone"></i> Contact Us</a></li>
+        </center>
+    </ul>
+</nav>
+</header>
+    
+        <h1 class="head">About Us</h1>
+
+    <!-- About Us Section -->
+    <section class="about-container">
+        <div class="about-section">
+            <div class="about-text">
+                <h2>Our Mission</h2>
+                <p>We are committed to providing job seekers with an efficient platform to connect with top employers. Our portal offers access to thousands of job listings, making it easier for candidates to find opportunities that match their skills and experience.</p>
+            </div>
+            <div class="about-image">
+                <img src="Picture/mission.jpeg" alt="mission.jpeg">
+            </div>
+        </div>
+
+        <div class="vision-section">
+            <div class="vision-text">
+                <h2>Our Vision</h2>
+                <p>We aim to revolutionize the job search process, making it more accessible and user-friendly. We strive to bridge the gap between job seekers and employers by leveraging cutting-edge technology and personalized services to enhance the overall recruitment experience.</p>
+            </div>
+            <div class="vision-image">
+                <img src="Picture/vision.jpg" alt="vision.jpg">
+            </div>
+        </div>
+    </section>
+
+    <!-- Running Numbers Section -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-box">
+                <img src="Picture/Jobs Posted.gif" alt="Jobs Posted Icon">
+                <div class="stat-number" data-target="5000">0</div>
+                <div class="stat-label">Jobs Posted</div>
+            </div>
+            <div class="stat-box">
+                <img src="Picture/Employers Registered.gif" alt="Employers Icon">
+                <div class="stat-number" data-target="1200">0</div>
+                <div class="stat-label">Employers Registered</div>
+            </div>
+            <div class="stat-box">
+                <img src="Picture/Candidates Hired.gif" alt="Candidates Hired Icon">
+                <div class="stat-number" data-target="3000">0</div>
+                <div class="stat-label">Candidates Hired</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <div class="team-section">
+        <h2>Meet Our Team</h2>
+        <div class="team-grid">
+            <div class="team-member">
+                <img src="Picture/MAN2.jpg" alt="CEO">
+                <h3><b>ROKESH G</b></h3>
+                <p>CEO & Founder</p>
+            </div>
+            <div class="team-member">
+                <img src="Picture/MAN1.jpg" alt="CTO">
+                <h3><b>DHARASHNAN A</b></h3>
+                <p>Vice President (VP)</p>
+            </div>
+            <div class="team-member">
+                <img src="Picture/MAN3.jpg" alt="COO">
+                <h3><b>SARVESH P</b></h3>
+                <p>Senior Manager</p>
+            </div>
+            <div class="team-member">
+                <img src="Picture/MAN4.jpg" alt="COO">
+                <h3><b>HARISH K</b></h3>
+                <p>Assistant Vice President (AVP)</p>
+            </div>
+            <div class="team-member">
+                <img src="Picture/MAN5.jpg" alt="COO">
+                <h3><b>Our Team Members</b></h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2024 Dream Drive . <br> All rights reserved.</p>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/" target="blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://x.com/?lang=en" target="blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://in.linkedin.com/" target="blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/" target="blank"><i class="fab fa-instagram"></i></a>
+        </div>
+    </footer>
+
+    <!-- Running Numbers JavaScript -->
+    <script>
+        const counters = document.querySelectorAll('.stat-number');
+        const speed = 100; // Speed of the counter
+
+        counters.forEach(counter => {
+            const updateCount = () => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+
+                const inc = target / speed;
+
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + inc);
+                    setTimeout(updateCount, 20);
+                } else {
+                    counter.innerText = target;
+                }
+            };
+
+            updateCount();
+        });
+    </script>
+
+</body>
+</html>

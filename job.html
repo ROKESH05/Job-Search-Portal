@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Job Search Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" type="text/css" href="https://t4.ftcdn.net/jpg/05/05/61/73/360_F_505617309_NN1CW7diNmGXJfMicpY9eXHKV4sqzO5H.jpg">
+	<style type="text/css">
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header .logo img {
+    width:180px;
+    height: auto;
+    border-radius: 20%;
+    border: 3px dashed white;
+    padding: 5px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    font-weight: bold;
+    letter-spacing: 1.2px;
+    animation: slideIn 1s ease-in-out;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li {
+    display: inline-block;
+    position: relative;
+}
+
+nav ul li a {
+    font-weight: bold;
+    color: white;
+    padding: 10px 15px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+/* Hero Section */
+.hero {
+    background-image: url('https://bluewaverp.com/wp-content/uploads/2023/06/1-1024x607.png'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; 
+    background-repeat: no-repeat;
+    color: black; 
+    text-align: center;
+    padding: 100px 0;
+    animation: fadeIn 1.5s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-top: 50px;
+}
+
+
+.hero h2 {
+    font-size: 3em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    animation: zoomIn 1s ease-in-out;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    animation: fadeInUp 1.2s ease-in-out;
+}
+
+
+.cta-button {
+    padding: 15px 30px;
+    font-size: 1.2em;
+    color: #fff;
+    background-color: #e74c3c;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    animation: bounceIn 1.3s ease-in-out;
+}
+
+.cta-button:hover {
+    background-color: #c0392b;
+    letter-spacing: 3px;
+    transition: 0.5s linear;
+}
+
+.cta-button a {
+    color: white;
+    text-decoration: none;
+}
+#jobs h2{
+    padding: 30px;
+    margin: 30px;
+    text-align: center;
+    font-size: 40px;
+}
+
+#jobs {
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+.job-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 2fr));
+    gap: 40px;
+    margin: 20px;
+}
+
+.job-listing {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.job-listing:hover {
+    transform: scale(1.05);
+}
+
+.job-image {
+    width: 100%;
+    height: 100%;
+    display: block;
+    transition: transform 0.3s;
+    padding: 15px;
+}
+
+.job-details {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 15px;
+    transform: translateY(100%);
+    transition: transform 0.3s;
+    background-color: none;
+}
+
+.job-listing:hover .job-details {
+    transform: translateY(0);
+}
+
+.job-details h3 {
+    margin: 0 0 5px;
+}
+
+.job-details p {
+    margin: 0;
+}
+
+h3 {
+    margin: 10px 0;
+    font-size: 1.2em;
+}
+
+.apply-button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.apply-button:hover {
+    background-color: #0056b3;
+} 
+/* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        footer .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        footer .social-icons a {
+            color: white;
+            font-size: 1.5em;
+            transition: color 0.3s ease;
+        }
+
+        footer .social-icons a:hover {
+            color: #e74c3c;
+        }
+
+
+	</style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+        <a href="index.html"><img src="Picture/logo.gif" alt="Job Search Portal Logo" /></a>
+        </div>
+        <h1><a href="index.html">DreamDrive</a></h1>
+    </header>
+    <header>
+    <nav>
+    <ul>
+        <center><li><a href="index.html" target="blank"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="about.html" target="blank"><i class="fas fa-info-circle"></i> About Us</a></li>
+        <li><a href="job.html" target="blank"><i class="fas fa-briefcase"></i> Job Listings</a></li>
+        <li><a href="apply.html" target="blank"><i class="fas fa-paper-plane"></i> Apply Now</a></li>
+        <li><a href="contact.html" target="blank"><i class="fas fa-phone"></i> Contact Us</a></li>
+        </center>
+    </ul>
+</nav>
+</header>
+
+
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <h2>Find Your Dream Job Today</h2>
+            <p>Search and apply for jobs from top companies.</p>
+            <button class="cta-button"><a href="job.html">Explore Jobs</a></button>
+        </section>
+
+
+
+	<!-- Job Listings Section -->
+<section id="jobs">
+    <h2>Available Job Listings</h2>
+    <div class="job-grid">
+        <!-- Job 1 -->
+        <div class="job-listing">
+            <img src="Picture/front.jpg" class="job-image">
+            <div class="job-details">
+                <h3>Front-End Developer</h3>
+                <p>Company: Tech Solutions</p>
+                <p>Location: Remote</p>
+                <p>Description: Experienced developer.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 2 -->
+        <div class="job-listing">
+            <img src="Picture/Backend Developer.jpg" class="job-image">
+            <div class="job-details">
+                <h3>Backend Developer</h3>
+                <p>Company: Innovate Labs</p>
+                <p>Location: San Francisco, CA</p>
+                <p>Description: Build scalable apps.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 3 -->
+        <div class="job-listing">
+            <img src="Picture/UIUX Designer.jpg" alt="UI/UX Designer" class="job-image">
+            <div class="job-details">
+                <h3>UI/UX Designer</h3>
+                <p>Company: Creative Minds</p>
+                <p>Location: New York, NY</p>
+                <p>Description: Design user interfaces.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 4 -->
+        <div class="job-listing">
+            <img src="Picture/Data Scientist.jpg" alt="Data Scientist" class="job-image">
+            <div class="job-details">
+                <h3>Data Scientist</h3>
+                <p>Company: Data Solutions</p>
+                <p>Location: Boston, MA</p>
+                <p>Description: Analyze complex data.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 5 -->
+        <div class="job-listing">
+            <img src="Picture/DevOps Engineer.jpg" alt="DevOps Engineer" class="job-image">
+            <div class="job-details">
+                <h3>DevOps Engineer</h3>
+                <p>Company: Cloud Innovations</p>
+                <p>Location: Remote</p>
+                <p>Description: Automate deployment processes.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 6 -->
+        <div class="job-listing">
+            <img src="Picture/Product Manager.jpg" alt="Project Manager" class="job-image">
+            <div class="job-details">
+                <h3>Project Manager</h3>
+                <p>Company: Agile Corp</p>
+                <p>Location: Chicago, IL</p>
+                <p>Description: Oversee project delivery.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 7 -->
+        <div class="job-listing">
+            <img src="Picture/grapgic.jpg" alt="Graphic Designer" class="job-image">
+            <div class="job-details">
+                <h3>Graphic Designer</h3>
+                <p>Company: Design Hub</p>
+                <p>Location: Los Angeles, CA</p>
+                <p>Description: Create visual concepts.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 8 -->
+        <div class="job-listing">
+            <img src="Picture/SEO.jpg" alt="SEO Specialist" class="job-image">
+            <div class="job-details">
+                <h3>SEO Specialist</h3>
+                <p>Company: Marketing Pros</p>
+                <p>Location: Remote</p>
+                <p>Description: Optimize website visibility.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 9 -->
+        <div class="job-listing">
+            <img src="Picture/Content Writer.jpg" alt="Content Writer" class="job-image">
+            <div class="job-details">
+                <h3>Content Writer</h3>
+                <p>Company: Content Creators</p>
+                <p>Location: Remote</p>
+                <p>Description: Write engaging content.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 10 -->
+        <div class="job-listing">
+            <img src="Picture/mobile.jpg" alt="Mobile Developer" class="job-image">
+            <div class="job-details">
+                <h3>Mobile Developer</h3>
+                <p>Company: App Innovations</p>
+                <p>Location: Seattle, WA</p>
+                <p>Description: Develop mobile applications.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 11 -->
+        <div class="job-listing">
+            <img src="Picture/System Administrator.jpeg" alt="System Administrator" class="job-image">
+            <div class="job-details">
+                <h3>System Administrator</h3>
+                <p>Company: IT Services</p>
+                <p>Location: Austin, TX</p>
+                <p>Description: Maintain IT infrastructure.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 12 -->
+        <div class="job-listing">
+            <img src="Picture/Network Engineer.jpg" alt="Network Engineer" class="job-image">
+            <div class="job-details">
+                <h3>Network Engineer</h3>
+                <p>Company: Networking Solutions</p>
+                <p>Location: Denver, CO</p>
+                <p>Description: Manage network systems.</p>
+                <a href="apply.html"  target="blank"class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 13 -->
+        <div class="job-listing">
+            <img src="Picture/Technical Support.png" alt="Technical Support" class="job-image">
+            <div class="job-details">
+                <h3>Technical Support</h3>
+                <p>Company: Support Co.</p>
+                <p>Location: Miami, FL</p>
+                <p>Description: Assist customers technically.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 14 -->
+        <div class="job-listing">
+            <img src="Picture/Sales Executive.jpg" alt="Sales Executive" class="job-image">
+            <div class="job-details">
+                <h3>Sales Executive</h3>
+                <p>Company: Sales Group</p>
+                <p>Location: Atlanta, GA</p>
+                <p>Description: Drive sales growth.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 15 -->
+        <div class="job-listing">
+            <img src="Picture/hr.jpg" alt="HR Manager" class="job-image">
+            <div class="job-details">
+                <h3>HR Manager</h3>
+                <p>Company: Human Resources</p>
+                <p>Location: Chicago, IL</p>
+                <p>Description: Manage employee relations.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 16 -->
+        <div class="job-listing">
+            <img src="Picture/Marketing Manager.jpg" alt="Marketing Manager" class="job-image">
+            <div class="job-details">
+                <h3>Marketing Manager</h3>
+                <p>Company: Marketing Experts</p>
+                <p>Location: New York, NY</p>
+                <p>Description: Develop marketing strategies.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 17 -->
+        <div class="job-listing">
+            <img src="Picture/Business Analyst.jpg" alt="Business Analyst" class="job-image">
+            <div class="job-details">
+                <h3>Business Analyst</h3>
+                <p>Company: Analytics Group</p>
+                <p>Location: Remote</p>
+                <p>Description: Analyze business needs.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 18 -->
+        <div class="job-listing">
+            <img src="Picture/Copywriter.webp" alt="Copywriter" class="job-image">
+            <div class="job-details">
+                <h3>Copywriter</h3>
+                <p>Company: Ad Agency</p>
+                <p>Location: Remote</p>
+                <p>Description: Create persuasive text.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 19 -->
+        <div class="job-listing">
+            <img src="Picture/Database Administrator.jpg" alt="Database Administrator" class="job-image">
+            <div class="job-details">
+                <h3>Database Administrator</h3>
+                <p>Company: Database Co.</p>
+                <p>Location: Houston, TX</p>
+                <p>Description: Manage database systems.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 20 -->
+        <div class="job-listing">
+            <img src="Picture/Cloud-Engineer.webp" alt="Cloud Engineer" class="job-image">
+            <div class="job-details">
+                <h3>Cloud Engineer</h3>
+                <p>Company: Cloud Services</p>
+                <p>Location: Remote</p>
+                <p>Description: Design cloud solutions.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 21 -->
+        <div class="job-listing">
+            <img src="Picture/e-commerce.jpg" alt="E-commerce Specialist" class="job-image">
+            <div class="job-details">
+                <h3>E-commerce Specialist</h3>
+                <p>Company: E-commerce Co.</p>
+                <p>Location: San Diego, CA</p>
+                <p>Description: Manage online sales.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 22 -->
+        <div class="job-listing">
+            <img src="Picture/game.jpg" alt="Game Developer" class="job-image">
+            <div class="job-details">
+                <h3>Game Developer</h3>
+                <p>Company: Gaming Studio</p>
+                <p>Location: Seattle, WA</p>
+                <p>Description: Develop video games.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 23 -->
+        <div class="job-listing">
+            <img src="Picture/Research Scientist.jpg" alt="Research Scientist" class="job-image">
+            <div class="job-details">
+                <h3>Research Scientist</h3>
+                <p>Company: Science Labs</p>
+                <p>Location: Boston, MA</p>
+                <p>Description: Conduct scientific research.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 24 -->
+        <div class="job-listing">
+            <img src="Picture/AI.jpg" alt="Artificial Intelligence Engineer" class="job-image">
+            <div class="job-details">
+                <h3>AI Engineer</h3>
+                <p>Company: AI Innovations</p>
+                <p>Location: San Francisco, CA</p>
+                <p>Description: Build AI systems.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+
+        <!-- Job 25 -->
+        <div class="job-listing">
+            <img src="Picture/Security Analyst.jpg" alt="Security Analyst" class="job-image">
+            <div class="job-details">
+                <h3>Security Analyst</h3>
+                <p>Company: Cybersecurity Co.</p>
+                <p>Location: Remote</p>
+                <p>Description: Protect digital assets.</p>
+                <a href="apply.html" target="blank" class="apply-button">Apply Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2024 DreamDrive. All rights reserved.</p>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/" target="blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://x.com/?lang=en" target="blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://in.linkedin.com/" target="blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/" target="blank"><i class="fab fa-instagram"></i></a>
+        </div>
+    </footer>
+
+
+</body>
+</html>
